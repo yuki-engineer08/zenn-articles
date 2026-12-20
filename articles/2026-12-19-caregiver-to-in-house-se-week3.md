@@ -12,7 +12,7 @@ published: true
 
 先週分はこちらです。
 
-https://d3o7t81m8nyt3g.cloudfront.net/blog/2026-12-12-caregiver-to-in-house-se-sql
+https://blog.carexcode.com/blog/2026-12-12-caregiver-to-in-house-se-sql
 
 先週はSQLについてお話ししました。これはほんの序章に過ぎなかったと思い知らされます。
 

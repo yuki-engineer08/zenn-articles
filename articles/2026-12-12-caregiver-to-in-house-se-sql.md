@@ -14,11 +14,11 @@ published: true
 
 前回は、入社初日からの1週間を書きました。今回はその続きで、学んだことと仕事でしたことの備忘録です。
 
-https://d3o7t81m8nyt3g.cloudfront.net/blog/2026-12-06-caregiver-to-in-house-se-first-week
+https://blog.carexcode.com/blog/2026-12-06-caregiver-to-in-house-se-first-week
 
 SQLそのものについては、SQL入門講座にまとめています。「SQLってなんぞや？」という方は、先にそちらを読んでみてください。
 
-https://d3o7t81m8nyt3g.cloudfront.net/blog/2026-12-11-sql-beginner-course
+https://blog.carexcode.com/blog/2026-12-11-sql-beginner-course
 
 ## 今週はひたすらSQLの課題
 
